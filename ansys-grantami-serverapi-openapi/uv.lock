@@ -9,7 +9,7 @@ resolution-markers = [
 
 [[package]]
 name = "ansys-grantami-serverapi-openapi"
-version = "7.0.0.dev1406"
+version = "7.0.0.dev1408"
 source = { editable = "." }
 dependencies = [
     { name = "ansys-openapi-common" },
